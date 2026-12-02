@@ -4,12 +4,6 @@ Python 기초부터 데이터 분석, 머신러닝, 신경망과 생성형 모�
 
 현재 관심사는 Webdex와 로컬 Codex 오케스트레이션입니다. 이 페이지에서는 그 이전의 학습 과정을 주제별로 찾아볼 수 있습니다.
 
-## 현재 만드는 것 — BlackWall
-
-[BlackWall](https://blackwall.co.kr)은 이수(Su Lee)가 2026년 10월 11일 시작한 개인 학습 도구 프로젝트입니다. 구조화된 공부 기록에서 오늘 할 한 가지와 시간표를 고르는 [규칙 기반 데모](https://blackwall.co.kr/#demo)를 공개했습니다. [창업자 소개와 작업물·개발 계획](https://blackwall.co.kr/about.html)에서 현재 구현 범위와 향후 Claude 연동 계획을 확인할 수 있습니다.
-
-이 저장소의 2023년 자료는 창업자 개인의 교육·학습 기록이며 BlackWall의 과거 사업 실적은 아닙니다.
-
 ## 저장소 안내
 
 ### Python 기초
